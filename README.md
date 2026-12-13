@@ -50,17 +50,12 @@
 <br />
 
 <!-- Блок статистики: адаптивный под тему, использует рабочий форк -->
-<div align="center" style="display: flex; justify-content: center; gap: 20px; flex-wrap: wrap;">
+<!-- Блок статистики: оставлена только карточка со звездами -->
+<div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-six-seven.vercel.app/api?username=dexield&show_icons=true&count_private=true&theme=transparent&title_color=7289DA&icon_color=4DB6AC&text_color=ffffff&rank_icon=github">
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-six-seven.vercel.app/api?username=dexield&show_icons=true&count_private=true&theme=default&title_color=7289DA&icon_color=4DB6AC&rank_icon=github">
-    <img alt="GitHub Stats" src="https://github-readme-stats-six-seven.vercel.app/api?username=dexield&show_icons=true&count_private=true&theme=default&title_color=7289DA&icon_color=4DB6AC&rank_icon=github" height="180px">
-  </picture>
-
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-six-seven.vercel.app/api/top-langs/?username=dexield&layout=compact&langs_count=8&theme=transparent&title_color=7289DA&text_color=ffffff&hide=css,html">
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-six-seven.vercel.app/api/top-langs/?username=dexield&layout=compact&langs_count=8&theme=default&title_color=7289DA&hide=css,html">
-    <img alt="Top Languages" src="https://github-readme-stats-six-seven.vercel.app/api/top-langs/?username=dexield&layout=compact&langs_count=8&theme=default&title_color=7289DA&hide=css,html" height="180px">
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.shion.dev/api?username=dexield&show_icons=true&count_private=true&theme=transparent&title_color=7289DA&icon_color=4DB6AC&text_color=ffffff&rank_icon=github&hide_title=true">
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.shion.dev/api?username=dexield&show_icons=true&count_private=true&theme=default&title_color=7289DA&icon_color=4DB6AC&rank_icon=github&hide_title=true">
+    <img alt="GitHub Stats" src="https://github-readme-stats.shion.dev/api?username=dexield&show_icons=true&count_private=true&theme=default&title_color=7289DA&icon_color=4DB6AC&rank_icon=github&hide_title=true" height="180px">
   </picture>
 </div>
 
