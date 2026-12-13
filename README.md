@@ -1,6 +1,5 @@
 <div align="center">
-  
-  <!-- Увеличенная высота баннера (200) -->
+  <!-- Баннер с волной -->
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7289DA,100:4DB6AC&height=200&section=header&text=dexield&fontSize=60&fontColor=ffffff&fontAlignY=35&desc=Low-Level%20%7C%20Systems%20Programming&descAlignY=55&descSize=16" width="100%" />
 
   <!-- Кнопки: прижаты вплотную к баннеру -->
@@ -23,11 +22,8 @@
 
   <br />
 
-</div>
-
-<!-- Таблица БЕЗ эмодзи, вынесена из div, чтобы были рамки -->
-<div align="center">
-  <table style="border-collapse: collapse; width: 70%; min-width: 500px;">
+  <!-- Таблица без эмодзи, с рамками (вынесена за пределы div align) -->
+  <table style="border-collapse: collapse; width: 70%; min-width: 500px; margin: 0 auto;">
     <tr>
       <td style="padding: 8px 15px; border: 1px solid #30363d; text-align: right;"><b>Currently learning</b></td>
       <td style="padding: 8px 15px; border: 1px solid #30363d; text-align: left;">Modern C++, Clang/LLVM, Low-level architecture</td>
@@ -51,11 +47,24 @@
   </table>
 </div>
 
-<div align="center">
-  <br />
-  <p align="center">
-    <img height="150" src="https://github-readme-stats.vercel.app/api?username=dexield&show_icons=true&hide_border=true&title_color=7289DA&icon_color=4DB6AC&text_color=333333&bg_color=00000000" alt="dexield's GitHub Stats" />
-    &nbsp;&nbsp;
-    <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dexield&layout=compact&hide_border=true&title_color=7289DA&text_color=333333&hide=css,html&bg_color=00000000" alt="Most Used Languages" />
-  </p>
+<br />
+
+<!-- Блок статистики: адаптивный под тему, использует рабочий форк -->
+<div align="center" style="display: flex; justify-content: center; gap: 20px; flex-wrap: wrap;">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-six-seven.vercel.app/api?username=dexield&show_icons=true&count_private=true&theme=transparent&title_color=7289DA&icon_color=4DB6AC&text_color=ffffff&rank_icon=github">
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-six-seven.vercel.app/api?username=dexield&show_icons=true&count_private=true&theme=default&title_color=7289DA&icon_color=4DB6AC&rank_icon=github">
+    <img alt="GitHub Stats" src="https://github-readme-stats-six-seven.vercel.app/api?username=dexield&show_icons=true&count_private=true&theme=default&title_color=7289DA&icon_color=4DB6AC&rank_icon=github" height="180px">
+  </picture>
+
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-six-seven.vercel.app/api/top-langs/?username=dexield&layout=compact&langs_count=8&theme=transparent&title_color=7289DA&text_color=ffffff&hide=css,html">
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-six-seven.vercel.app/api/top-langs/?username=dexield&layout=compact&langs_count=8&theme=default&title_color=7289DA&hide=css,html">
+    <img alt="Top Languages" src="https://github-readme-stats-six-seven.vercel.app/api/top-langs/?username=dexield&layout=compact&langs_count=8&theme=default&title_color=7289DA&hide=css,html" height="180px">
+  </picture>
 </div>
+
+<br />
+
+<!-- Подвал -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7289DA,100:4DB6AC&height=100&section=footer" />
